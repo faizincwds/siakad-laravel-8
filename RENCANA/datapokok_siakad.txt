@@ -1,0 +1,58 @@
+DAFTAR TABEL POKOK DATABASE SIAKAD
+🧍 Mahasiswa & Data Pribadi
+No	Nama Tabel	Deskripsi
+1	mahasiswa	Data pokok mahasiswa (identitas, alamat, orang tua, kebutuhan khusus)
+2	riwayat_mahasiswa	Status aktif, cuti, keluar, dll
+3	agama	Referensi agama
+4	kebutuhan_khusus	Referensi kebutuhan khusus
+
+🎓 Akademik & Registrasi
+No	Nama Tabel	Deskripsi
+5	program_studi	Data prodi, jenjang, akreditasi
+6	kurikulum	Kurikulum aktif pada program studi
+7	matakuliah	Daftar mata kuliah, SKS, semester
+8	paket_kurikulum	Relasi kurikulum ↔ mata kuliah
+9	kelas_kuliah	Jadwal kelas berdasarkan mata kuliah, dosen, ruang, waktu
+10	registrasi_kuliah	Data mahasiswa per semester (KRS)
+11	nilai	Nilai akhir mahasiswa per mata kuliah
+12	transkrip	Rekap nilai tiap mahasiswa
+
+👨‍🏫 Dosen & Pengajaran
+No	Nama Tabel	Deskripsi
+13	dosen	Data dosen internal maupun luar
+14	dosen_pengajar	Dosen yang mengampu mata kuliah
+15	jadwal_kuliah	Jadwal mengajar dosen, relasi kelas dan waktu
+
+🏫 Layanan Akademik
+No	Nama Tabel	Deskripsi
+16	ruangan	Daftar ruang kelas
+17	tahun_ajaran	Periode tahun akademik
+18	semester	Semester aktif, genap/ganjil
+19	status_mahasiswa	Referensi: aktif, cuti, lulus, dikeluarkan
+
+💳 Pembayaran & Keuangan
+No	Nama Tabel	Deskripsi
+20	tagihan	Data tagihan per mahasiswa
+21	pembayaran	Riwayat pembayaran mahasiswa
+
+📑 Referensi & Master Data
+No	Nama Tabel	Deskripsi
+22	jenis_kelamin	L/P
+23	jenis_tinggal	Orang tua, kos, asrama, dll
+24	alat_transportasi	Jalan kaki, motor, bus, dll
+25	pendidikan	SD, SMP, SMA, S1, S2, dll
+26	pekerjaan	Petani, wiraswasta, ASN, dll
+27	penghasilan	Rentang pendapatan orang tua
+28	wilayah	Kode wilayah 8 digit
+
+🛡️ Admin & Autentikasi
+No	Nama Tabel	Deskripsi
+29	users	Pengguna sistem (admin, dosen, mahasiswa)
+30	roles	Peran pengguna (admin, operator, dosen, mahasiswa)
+31	log_aktivitas	Log login, ubah data, dll
+
+📝 Lainnya (Opsional)
+No	Nama Tabel	Deskripsi
+32	skripsi	Judul, dosen pembimbing, nilai skripsi
+33	bimbingan	Catatan bimbingan akademik atau skripsi
+34	dokumen_mahasiswa	File upload seperti ijazah, KTP, transkrip
